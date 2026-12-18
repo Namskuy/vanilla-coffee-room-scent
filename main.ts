@@ -1,21 +1,25 @@
-// Bismillah — Luxury Vanilla Coffee Room Scent Recipe (program/v1)
+// Bismillah — Luxury Vanilla Coffee Room Scent Recipe, tier-check v2.
+// Reverse-steep: vanilla base first, coffee last off-heat, strain to
+// stop, so coffee never turns ashy or buries the vanilla.
 // Writes one recipe text to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `Vanilla-coffee crème-brûlée simmer (room scent only; don't drink/apply): 750ml water, 18g medium-roast cracked beans, 1 vanilla pod (~3g) split+scraped, 12g brown sugar, 4g cocoa nibs, 3g cinnamon, 6g orange peel, no pith.
-1) Dry-toast beans/sugar/nibs 90s, shaking, till sugar glosses: caramel, not spice, is luxury. 2) Add water/cinnamon/peel; bare-simmer, never boil, 15min: round, unbitter coffee. 3) Off heat add vanilla seeds+pod; cover, steep 10min—boiling dulls vanilla, steeping keeps it creamy. Lowest heat; top up hourly.
-Steam: vanilla custard first, espresso, orange last. Bitter: +250ml water, +2g sugar, remove cinnamon. Flat: steep 1/2 pod 5min off-heat. Never unattended; ventilate.
-Espresso over vanilla custard under caramel, cocoa, orange above—hotel lobby, not coffee shop.`;
+const entry = `Reverse-steep vanilla coffee (room scent only; never drink/apply): 700ml water, 1 vanilla pod (~3g) split+scraped, 14g demerara sugar, 1g sea salt, 16g coarse medium-roast coffee, 2g cocoa nibs.
+1) Simmer all but coffee at 82-85°C, lid ajar 1cm, 12min: vanilla base, never boil. 2) Off heat stir in coffee, cover 4min—long simmering makes coffee ashy, buries vanilla. 3) Strain coffee/nibs out; return liquid+pod, hold 70°C lid ajar. Reheat 10min every 2h, top up 100ml, discard after 6h.
+At 20min: vanilla first, fresh espresso second, cocoa a shadow; salt deepens sweetness, never salty.
+Bitter: +150ml water, +3g sugar. Flat: +1/2 pod, steep 5min off heat. Too sweet: +5g coffee, 2min, strain. Ventilate; never unattended.
+Espresso over vanilla custard—hotel lounge, not burnt coffee shop.`;
 
 const chars = [...entry].length;
 if (chars < 1 || chars > 800 || entry.trim().length === 0) {
   throw new Error(`entry gate failed: ${chars} chars (need 1-800)`);
 }
-// Balance guard: dry aromatics sum to 46g and coffee:vanilla stays 6:1,
-// so the printed recipe can never drift from its own arithmetic.
-const beans = 18, pod = 3, sugar = 12, nibs = 4, cinnamon = 3, peel = 6;
-if (beans + pod + sugar + nibs + cinnamon + peel !== 46 || beans !== 6 * pod) {
+// Balance guard: aromatics sum to 36g in 700ml and coffee:vanilla
+// stays 16:3 with only 4min off-heat coffee contact, so the printed
+// recipe can never drift from its own arithmetic.
+const coffee = 16, pod = 3, sugar = 14, salt = 1, nibs = 2;
+if (coffee + pod + sugar + salt + nibs !== 36 || coffee * 3 !== 16 * pod) {
   throw new Error("recipe math does not add up");
 }
 

@@ -1,89 +1,43 @@
-# Selection record — vanilla coffee room scent
+# Selection record — vanilla coffee room scent, tier-check v2 (2026-12-19)
 
-Bismillah. Written during the 17 Dec 2026 recovery run after Dani's
-09:56 WIB go-ahead naming this repository. The campaign was checked
-live first: open, accepting entries, no entry fee, deadline
-07:03 WIB on 20 Dec 2026, and no earlier entry from our account, so
-nothing in a paid place could be overwritten. Antigravity was already
-known to be rate-limited (429, reset around 22 Dec), so no verdict
-from it is claimed here; the comparison below is our own, judged
-against the published brief.
+Bismillah. Slug u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557,
+gratis, pot $2 top 5, deadline 07:03 WIB 20 Des 2026. Entry v1
+01a281f7-c692-7623-8bb7-51ef97db381b rank R1 1882/5623 skor 548611,
+jauh di luar top-5 — aman diperbaiki, tidak menimpa reward.
+Gate entry.txt 1-800 karakter, room scent saja, tanpa aplikasi
+kulit, tanpa pelarut mudah terbakar. Antigravity 429 s.d. ~22 Des:
+tidak ada verdict Antigravity, dinilai sendiri lawan brief +
+kontrol + pola formula pemenang (LESSONS §13-14).
 
-## What the brief rewards
+## Diagnosis kontrol v1
+Enam aromatik bertumpuk (coffee/vanilla/caramel/cocoa/cinnamon/
+orange) melanggar keseimbangan; cracked beans disimmer 15min jadi
+pahit/ashy; dry-toast gula sampai glossy tidak repeatable; tanpa
+suhu, top-up volume, dan batas buang.
 
-Five things, in order: a short English recipe using ordinary kitchen
-ingredients with amounts, steps and a scent description; a balanced
-luxury aroma where vanilla and coffee sit in harmony; exact amounts
-another person could repeat; originality beyond the obvious mix; and
-room-only safety with a vivid description. Length by itself earns
-nothing, so every character had to work.
+## Twist v2: reverse-steep
+Vanilla base disimmer dulu (82-85°C, lid ajar 1cm, 12min), kopi
+masuk terakhir off-heat 4min lalu disaring keluar (strain-to-stop),
+1g garam penekan pahit. Urutan dibalik dari simmer biasa dan
+mengubah hasil aroma, bukan ganti nama. Kandidat lain (dry salt
+diffuser, vanilla-milk, cold reed glycerin, simmer klasik) gugur
+di funnel draft; kontrol ikut sebagai pembanding wajib.
 
-## Twelve starting shapes
+## Teks final (792 karakter, 5 baris)
+Reverse-steep vanilla coffee (room scent only; never drink/apply):
+700ml water, 1 vanilla pod (~3g) split+scraped, 14g demerara sugar,
+1g sea salt, 16g coarse medium-roast coffee, 2g cocoa nibs. Simmer
+all but coffee 82-85°C 12min; off heat coffee cover 4min; strain,
+hold 70°C, reheat 10min/2h, top up 100ml, discard after 6h.
+Checkpoint At 20min (setelah total proses 16min): vanilla first,
+fresh espresso second, cocoa a shadow. Rescue tiga arah exact:
+bitter/flat/too sweet. Ventilate; never unattended.
 
-1. Ground coffee, vanilla extract and cinnamon boiled together (control).
-2. A dry bowl of beans, pod pieces, cinnamon and dried orange.
-3. A reed diffuser built on water and glycerin.
-4. Beans, brown sugar and cocoa nibs toasted dry, then simmered,
-   with the vanilla pod steeped after the heat goes off.
-5. A Turkish-style cezve ritual with cardamom and vanilla sugar.
-6. Wax melts made from kitchen fats.
-7. Scented coarse salt warmed by sunlight.
-8. A slow cooker with espresso, pod and dairy.
-9. Two pots in two rooms, blending in the air.
-10. A cloth sachet of warmed beans and pod on a radiator.
-11. A cold-brew spray bottle.
-12. A studded orange pomander coated in coffee-vanilla sugar.
-
-## First cut, twelve to six
-
-Safety and plain-kitchen practicality removed the diffuser (glycerin,
-mould, weak throw), the wax melts (burn risk), the dairy pot (spoils,
-reads as a drink), the spray (skin-adjacent, mould), the two-pot idea
-(balance cannot be repeated) and the pomander (slow, decorative
-amounts). Remaining: the control, the dry bowl, the dry-toast simmer,
-the cezve, the salt bowl and the sachet.
-
-## Second cut, six to three
-
-Balance plus repeatability removed the dry bowl (throw too weak,
-balance merely asserted), the salt bowl (release unproven, gimmick
-risk) and the sachet (depends on a radiator, no checkpoint). Remaining:
-the control, the dry-toast simmer and the cezve.
-
-## Final pairing, both orders
-
-Dry-toast simmer against the control, each way round: the simmer wins
-both times. Cracked beans instead of grounds, a bare simmer that never
-boils, and vanilla added off the heat keep the two leads in harmony,
-while the control turns bitter and loses its vanilla. Toasting sugar
-until it glosses is a technique, not the obvious combination, and a
-pod instead of extract removes the flammable-solvent worry entirely.
-The control wins only on simplicity, which the brief does not reward.
-
-Dry-toast simmer against the cezve, each way round: the simmer wins
-again. The cezve ritual is charming but reads as a drink being made,
-tips toward coffee and spice, and its vanilla sugar is less exact
-than a weighed pod. The simmer's steam-order checkpoint and its two
-exact rescue adjustments settle reproducibility.
-
-## Why this version
-
-The single original twist is the crème-brûlée move: ninety seconds of
-dry heat turns beans, sugar and nibs into a caramel crust, so luxury
-comes from caramel rather than extra spice. Vanilla never boils; it
-steeps covered for ten minutes off the heat and stays creamy. Against
-our previous recipe entries the gain is consequence plus specificity:
-a checkpoint naming the order the steam should arrive in, and rescue
-deltas for both failure directions, all inside an 800-character gate.
-
-## Arithmetic behind the amounts
-
-Dry aromatics total 46 grams in 750 millilitres of water. Coffee to
-vanilla is six to one by weight, which the pod's potency carries.
-Sugar at 12 grams rounds bitterness without sweetening the air.
-Cinnamon and orange peel stay as accents under both leads, and cocoa
-nibs bridge coffee toward vanilla. The bitter rescue adds 250
-millilitres of water and 2 grams of sugar and removes the cinnamon;
-the flat rescue steeps half a pod for five minutes off the heat.
-Water is the only liquid: no alcohol, no extract, no solvent, nothing
-for skin, and the text warns against leaving the pot unattended.
+## Adu vs kontrol
+Menang 4-0: balance (2 lead + aksen 2g/1g vs 6 aromatik),
+repeatability (suhu/celah tutup/waktu/top-up/batas buang exact),
+orisinalitas teknik reverse-steep, rescue 3 arah vs 2. Matematika
+36g aromatik/700ml, coffee:vanilla 16:3, kontak kopi 4min off-heat.
+Verifier independen: FAIL pertama karena checkpoint At 10min tidak
+konsisten, diperbaiki jadi At 20min (panjang sama), re-check PASS
+792 karakter, keamanan room-scent lulus.
